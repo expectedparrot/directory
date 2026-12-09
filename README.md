@@ -287,6 +287,16 @@ Perla is a local-first CLI for competitive wargaming. It tests strategic decisio
 
 [GitHub (private)](https://github.com/expectedparrot/perla) · [Documentation (access required)](https://github.com/expectedparrot/perla#readme) · [HTML walkthrough (access required)](https://github.com/expectedparrot/perla/blob/main/docs/index.html)
 
+### Predict
+
+<p align="center">
+  <a href="https://github.com/expectedparrot/predict"><img src="docs/assets/predict-artwork.webp" width="640" alt="A green parrot beside a crystal ball, framed by expectation brackets"></a>
+</p>
+
+Predict helps researchers forecast binary events and track the evidence behind each estimate. Map a condition into yes and no branches, forecast the target on each branch, and combine the estimates into an overall probability. When outcomes resolve, compare the original forecast with the forecast for the branch that occurred.
+
+[GitHub](https://github.com/expectedparrot/predict) · [Documentation](https://expectedparrot.github.io/predict/) · [Conditional forecasting walkthrough](https://github.com/expectedparrot/predict/blob/main/docs/CONDITIONAL_FORECASTS.md)
+
 ### Premortem
 
 <p align="center">
@@ -397,16 +407,6 @@ UXTest is an agent-first CLI for running synthetic-user UX studies against live 
 
 [GitHub](https://github.com/expectedparrot/uxtest) · [Tutorial](https://expectedparrot.github.io/uxtest/)
 
-### Vorhersage
-
-<p align="center">
-  <a href="https://github.com/expectedparrot/vorhersage"><img src="docs/assets/vorhersage-artwork.webp" width="640" alt="Vorhersage artwork: a green parrot connected to sensors in a glass tank, framed by expectation brackets"></a>
-</p>
-
-Vorhersage is a forecasting workbench for agents. It turns binary-event questions into durable research workflows, preserving source provenance, probability judgments, reviews, revisions, and outcomes. It integrates with Epiq, supports optional scenario mixtures and related-question checks, and provides configurable monitoring and matched forecast evaluation.
-
-[GitHub](https://github.com/expectedparrot/vorhersage) · [Documentation](https://expectedparrot.github.io/vorhersage/)
-
 ### Voting
 
 <p align="center">
@@ -495,6 +495,7 @@ The projects below use each package as a research instrument, not just as a soft
 | Niles | Do structured relationship-management reminders improve follow-up completion or response rates in small research teams? | Pilot a consent-based follow-up log with a student organization; compare completion before and after reminders. |
 | Oneheart | How do network structure and behavioral rules affect cooperation and norm emergence in multi-agent simulations? | Run a repeated public-goods or coordination game across network structures; test robustness across seeds and models. |
 | Perla | How accurately can adversarial, role-separated wargames anticipate strategic moves in historical crises? | Replay a bounded historical decision using dated evidence and score registered predictions against the record. |
+| Predict | When does knowing whether a condition occurred improve forecast accuracy? | Record an unconditional forecast and both branch forecasts before the condition resolves. Compare Brier scores for the unconditional and realized-branch forecasts across the same events. |
 | Premortem | Does a structured premortem increase detection of project failure modes and adoption of mitigations? | Randomize student teams to premortem or standard planning; blind-rate risk coverage and mitigation specificity. |
 | Pruefung | Can AI-generated assessment items measure the intended learning outcomes as reliably as instructor-written items? | Build equivalent quiz forms, check alignment with a rubric, and compare difficulty and discrimination in a class pilot. |
 | Raiffa | When is collecting additional information worth its cost in real decisions, and how accurately do decision models identify that threshold? | Model a bounded decision with uncertain outcomes; compare value-of-information recommendations to observed choices or outcomes. |
@@ -506,7 +507,6 @@ The projects below use each package as a research instrument, not just as a soft
 | Umriss | How well can synthetic populations calibrated to published marginals predict held-out survey responses? | Calibrate to one public survey's marginals and evaluate untouched items and subgroup-level error. |
 | Urteil | When do LLM ratings agree with human raters, and which rubric or aggregation choices improve validity? | Score a public text dataset with humans and models; compare reliability, bias by subgroup, and criterion validity. |
 | UXTest | How well do synthetic users find usability problems that human users encounter on the same interface? | Run synthetic and human users through a small website task; compare issue recall, severity, and false positives. |
-| Vorhersage | Do structured evidence reviews and revision logs improve probabilistic forecast calibration over unaided judgments? | Forecast a set of resolvable events, record updates, and compare Brier scores with a baseline forecaster. |
 | Voting | How often do voting rules select different winners, and which rule best reflects voters' stated collective objectives? | Collect ranked, approval, and score ballots for a class decision; compare winners, strategic sensitivity, and criteria chosen in advance. |
 | Zermelo | How many pairwise comparisons are needed to recover reliable rankings, and when does adaptive sampling help? | Rank a small set of essays or products under fixed and adaptive comparison budgets; assess held-out ranking accuracy. |
 | Zitate | How accurately can human and model reviewers detect unsupported or misrepresented citations in manuscripts? | Create a benchmark of claims with verified source passages and test citation-audit judgments against expert labels. |

@@ -34,6 +34,7 @@ their upstream sources for future updates.
 | [mcda-artwork.webp](mcda-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/mcda/main/docs/mcda-package.png) |
 | [messick-artwork.webp](messick-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/messick/main/docs/assets/messick-artwork.png) |
 | [niles-artwork.webp](niles-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/niles/master/docs/assets/niles-artwork.png) |
+| [predict-artwork.webp](predict-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/predict/main/docs/assets/predict-artwork.png) |
 | [premortem-artwork.webp](premortem-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/premortem/main/docs/assets/premortem-mark.png) |
 | [pruefung-artwork.webp](pruefung-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/pruefung/main/assets/pruefung-artwork.png) |
 | [raiffa-artwork.webp](raiffa-artwork.webp) | User-supplied artwork; [original PNG](https://raw.githubusercontent.com/expectedparrot/raiffa/main/docs/assets/raiffa-artwork.png) |
@@ -44,7 +45,6 @@ their upstream sources for future updates.
 | [treffen-artwork.webp](treffen-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/treffen/main/docs/assets/treffen-package.png) |
 | [umriss-artwork.webp](umriss-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/umriss/main/docs/assets/umriss-art.png) |
 | [uxtest-artwork.webp](uxtest-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/uxtest/main/docs/assets/uxtest-package.png) |
-| [vorhersage-artwork.webp](vorhersage-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/vorhersage/main/docs/assets/vorhersage-artwork.png) |
 | [voting-artwork.webp](voting-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/voting/main/docs/assets/voting-mark.png) |
 | [zugunruhe-artwork.webp](zugunruhe-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/zugunruhe/main/assets/readme-artwork.png) |
 | [zwicky-artwork.webp](zwicky-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/zwicky/main/docs/assets/zwicky-morphological-parrots.png) |
