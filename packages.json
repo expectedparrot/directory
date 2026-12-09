@@ -327,7 +327,9 @@
       "forecast evaluation",
       "conditional forecasting",
       "condition mapping",
-      "sub-forecasts"
+      "sub-forecasts",
+      "event networks",
+      "forecaster disagreement"
     ],
     "repository": "https://github.com/expectedparrot/predict",
     "readme_url": "https://raw.githubusercontent.com/expectedparrot/predict/HEAD/README.md",
