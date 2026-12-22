@@ -231,16 +231,6 @@ Langley implements Richards Heuer's Analysis of Competing Hypotheses method. A r
 
 [GitHub](https://github.com/expectedparrot/langley) · [Tutorial](https://expectedparrot.github.io/langley/)
 
-### McCall
-
-<p align="center">
-  <a href="https://github.com/expectedparrot/mccall"><img src="docs/assets/mccall-artwork.webp" width="640" alt="McCall job-post testing artwork"></a>
-</p>
-
-McCall is an agent-facing CLI for pretesting and refining job posts with EDSL candidate simulations. It preserves role requirements, post variants, persona provenance, portable Jobs and Results, and controlled comparisons so hiring teams can see how different candidate types interpret a post before publishing it.
-
-[GitHub](https://github.com/expectedparrot/mccall) · [Tutorial](https://expectedparrot.github.io/mccall/)
-
 ### MCDA
 
 <p align="center">
@@ -346,26 +336,6 @@ Spence is an applicant tracking CLI built on EDSL humanize. It connects job post
 Stanton is a local numerical estimation workbench for people and agents. It combines sourced estimates with unit-aware arithmetic, propagates uncertainty, and compares alternative estimation strategies while preserving provenance and revision history. Its agent guide supports research, sensitivity analysis, and issued conclusions that retain scope, dates, limitations, and unresolved evidence gaps.
 
 [GitHub](https://github.com/expectedparrot/stanton) · [Documentation](https://github.com/expectedparrot/stanton#readme) · [Research review walkthrough](https://github.com/expectedparrot/stanton/blob/main/docs/research-review.md)
-
-### Tommy
-
-<p align="center">
-  <a href="https://github.com/expectedparrot/tommy"><img src="docs/assets/tommy-artwork.webp" width="640" alt="Tommy package artwork"></a>
-</p>
-
-Tommy is an agent-facing CLI for preparing realistic sales roleplays with Expected Parrot. It preserves practice attempts and transcript-grounded reviews, produces self-contained coaching reports, and guides coding agents through each state transition with deterministic recommended actions.
-
-[GitHub](https://github.com/expectedparrot/tommy) · [Tutorial](https://expectedparrot.github.io/tommy/)
-
-### Treffen
-
-<p align="center">
-  <a href="https://github.com/expectedparrot/treffen"><img src="docs/assets/treffen-artwork.webp" width="640" alt="Treffen package artwork"></a>
-</p>
-
-Treffen is an agent-first CLI for preparing better meetings. It turns a meeting outcome and participant list into typed EDSL surveys and adaptive interviews, person-specific links and QR codes, evidence-backed synthesis, focused agendas and pre-reads, and durable decision records—while supporting both expected and confirmed attendance.
-
-[GitHub](https://github.com/expectedparrot/treffen) · [Tutorial](https://expectedparrot.github.io/treffen/)
 
 ### Umriss
 
@@ -479,7 +449,6 @@ The projects below use each package as a research instrument, not just as a soft
 | Katz | Can version-linked review ledgers reduce duplicate findings and improve the reproducibility of manuscript peer review? | Have reviewers assess one paper independently using a shared ledger; compare overlap, resolution tracking, and missing evidence. |
 | Kean | Does representing competing causal claims with explicit evidence links improve analyst agreement and revision quality? | Build a small claim-evidence graph for a public controversy and compare structured versus prose-only assessments. |
 | Langley | Does Analysis of Competing Hypotheses reduce confirmation bias compared with narrative evidence review? | Reanalyze a historical case with the ACH matrix and a prose control; blind-score hypothesis discrimination and auditability. |
-| McCall | Which job-post features change qualified applicants' understanding and intent to apply, and do simulated candidates predict those changes? | A/B test two ethically reviewed job-post variants with human readers and compare simulated candidate responses. |
 | MCDA | How sensitive are multi-criteria rankings to weight elicitation method and aggregation rule? | Rank a set of campus or public-policy options using participant weights; compare weighted-sum and outranking results. |
 | Niles | Do structured relationship-management reminders improve follow-up completion or response rates in small research teams? | Pilot a consent-based follow-up log with a student organization; compare completion before and after reminders. |
 | Oneheart | How do network structure and behavioral rules affect cooperation and norm emergence in multi-agent simulations? | Run a repeated public-goods or coordination game across network structures; test robustness across seeds and models. |
@@ -491,8 +460,6 @@ The projects below use each package as a research instrument, not just as a soft
 | Roth | How do matching mechanisms affect realized preferences, stability, and perceived fairness in two-sided allocation? | Compare deferred acceptance variants on a class project or public matching dataset; report ranks and unmatched rates. |
 | Spence | Do structured application forms and review rubrics improve consistency and job-relevant assessment in hiring? | Use fictional or consented applications to compare rubric-guided reviews with unstructured review; audit subgroup differences. |
 | Stanton | Which estimation method gives the best calibrated uncertainty intervals for practical numerical questions? | Forecast a set of resolvable quantities using sourced decomposition and compare calibration with unaided estimates. |
-| Tommy | Does transcript-grounded feedback improve sales-roleplay skill transfer compared with generic coaching? | Assign learners to feedback conditions, score a second roleplay with a blinded rubric, and compare improvement. |
-| Treffen | Do structured pre-meeting surveys improve meeting efficiency, participation, or decision quality? | Compare matched meetings with and without prework; code agenda coverage, speaking balance, and decision follow-through. |
 | Umriss | How well can synthetic populations calibrated to published marginals predict held-out survey responses? | Calibrate to one public survey's marginals and evaluate untouched items and subgroup-level error. |
 | Urteil | When do LLM ratings agree with human raters, and which rubric or aggregation choices improve validity? | Score a public text dataset with humans and models; compare reliability, bias by subgroup, and criterion validity. |
 | UXTest | How well do synthetic users find usability problems that human users encounter on the same interface? | Run synthetic and human users through a small website task; compare issue recall, severity, and false positives. |

@@ -30,7 +30,6 @@ their upstream sources for future updates.
 | [katz-artwork.webp](katz-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/katz/main/docs/katz-economist-parrot.png) |
 | [labeling-artwork.webp](labeling-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/urteil/master/docs/assets/labeling-parrot.png) |
 | [langley-artwork.webp](langley-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/langley/main/docs/assets/langley-package.png) |
-| [mccall-artwork.webp](mccall-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/mccall/main/assets/mccall-job-post-artwork.png) |
 | [mcda-artwork.webp](mcda-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/mcda/main/docs/mcda-package.png) |
 | [niles-artwork.webp](niles-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/niles/master/docs/assets/niles-artwork.png) |
 | [predict-artwork.webp](predict-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/predict/main/docs/assets/predict-artwork.png) |
@@ -40,8 +39,6 @@ their upstream sources for future updates.
 | [roth-artwork.webp](roth-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/roth/main/docs/assets/roth-package.png) |
 | [spence-artwork.webp](spence-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/spence/main/docs/assets/spence-artwork.png) |
 | [stanton-artwork.webp](stanton-artwork.webp) | User-supplied artwork; [original PNG](https://raw.githubusercontent.com/expectedparrot/stanton/main/docs/assets/stanton-artwork.png) |
-| [tommy-artwork.webp](tommy-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/tommy/main/docs/assets/tommy-artwork.png) |
-| [treffen-artwork.webp](treffen-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/treffen/main/docs/assets/treffen-package.png) |
 | [umriss-artwork.webp](umriss-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/umriss/main/docs/assets/umriss-art.png) |
 | [uxtest-artwork.webp](uxtest-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/uxtest/main/docs/assets/uxtest-package.png) |
 | [voting-artwork.webp](voting-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/voting/main/docs/assets/voting-mark.png) |
