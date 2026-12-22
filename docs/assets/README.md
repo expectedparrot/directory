@@ -32,7 +32,6 @@ their upstream sources for future updates.
 | [langley-artwork.webp](langley-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/langley/main/docs/assets/langley-package.png) |
 | [mccall-artwork.webp](mccall-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/mccall/main/assets/mccall-job-post-artwork.png) |
 | [mcda-artwork.webp](mcda-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/mcda/main/docs/mcda-package.png) |
-| [messick-artwork.webp](messick-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/messick/main/docs/assets/messick-artwork.png) |
 | [niles-artwork.webp](niles-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/niles/master/docs/assets/niles-artwork.png) |
 | [predict-artwork.webp](predict-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/predict/main/docs/assets/predict-artwork.png) |
 | [premortem-artwork.webp](premortem-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/premortem/main/docs/assets/premortem-mark.png) |

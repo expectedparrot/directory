@@ -251,16 +251,6 @@ MCDA is an agent-first, JSON-enveloped CLI for multi-criteria decision analysis.
 
 [GitHub](https://github.com/expectedparrot/mcda) · [Tutorial](https://github.com/expectedparrot/mcda#full-example-choosing-an-office-lease)
 
-### Messick
-
-<p align="center">
-  <a href="https://github.com/expectedparrot/messick"><img src="docs/assets/messick-artwork.webp" width="640" alt="Messick package artwork"></a>
-</p>
-
-Messick is an agent-first package for pretesting, revising, and validating EDSL survey instruments. It tracks intended constructs and uses, preserves immutable revisions and evidence provenance, and keeps simulation findings distinct from evidence about human respondents.
-
-[GitHub](https://github.com/expectedparrot/messick) · [Tutorial](https://expectedparrot.github.io/messick/)
-
 ### Niles
 
 <p align="center">
@@ -491,7 +481,6 @@ The projects below use each package as a research instrument, not just as a soft
 | Langley | Does Analysis of Competing Hypotheses reduce confirmation bias compared with narrative evidence review? | Reanalyze a historical case with the ACH matrix and a prose control; blind-score hypothesis discrimination and auditability. |
 | McCall | Which job-post features change qualified applicants' understanding and intent to apply, and do simulated candidates predict those changes? | A/B test two ethically reviewed job-post variants with human readers and compare simulated candidate responses. |
 | MCDA | How sensitive are multi-criteria rankings to weight elicitation method and aggregation rule? | Rank a set of campus or public-policy options using participant weights; compare weighted-sum and outranking results. |
-| Messick | Which survey pretesting signals best predict item failure or nonresponse among human respondents? | Pretest a short instrument with simulated agents, then field it to a small human sample and compare warning accuracy. |
 | Niles | Do structured relationship-management reminders improve follow-up completion or response rates in small research teams? | Pilot a consent-based follow-up log with a student organization; compare completion before and after reminders. |
 | Oneheart | How do network structure and behavioral rules affect cooperation and norm emergence in multi-agent simulations? | Run a repeated public-goods or coordination game across network structures; test robustness across seeds and models. |
 | Perla | How accurately can adversarial, role-separated wargames anticipate strategic moves in historical crises? | Replay a bounded historical decision using dated evidence and score registered predictions against the record. |
