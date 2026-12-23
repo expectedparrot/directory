@@ -25,15 +25,11 @@ their upstream sources for future updates.
 | [golden-artwork.webp](golden-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/golden/main/docs/assets/golden-artwork.png) |
 | [green-artwork.webp](green-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/green/main/docs/assets/green-conjoint-artwork.png) |
 | [helmer-artwork.webp](helmer-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/helmer/main/docs/assets/helmer-artwork.png) |
-| [ishikawa-artwork.webp](ishikawa-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/ishikawa/main/docs/assets/ishikawa-artwork.png) |
-| [kahn-artwork.webp](kahn-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/kahn/main/docs/assets/kahn-package.png) |
 | [katz-artwork.webp](katz-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/katz/main/docs/katz-economist-parrot.png) |
 | [labeling-artwork.webp](labeling-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/urteil/master/docs/assets/labeling-parrot.png) |
-| [langley-artwork.webp](langley-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/langley/main/docs/assets/langley-package.png) |
 | [mcda-artwork.webp](mcda-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/mcda/main/docs/mcda-package.png) |
 | [niles-artwork.webp](niles-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/niles/master/docs/assets/niles-artwork.png) |
 | [predict-artwork.webp](predict-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/predict/main/docs/assets/predict-artwork.png) |
-| [premortem-artwork.webp](premortem-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/premortem/main/docs/assets/premortem-mark.png) |
 | [pruefung-artwork.webp](pruefung-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/pruefung/main/assets/pruefung-artwork.png) |
 | [raiffa-artwork.webp](raiffa-artwork.webp) | User-supplied artwork; [original PNG](https://raw.githubusercontent.com/expectedparrot/raiffa/main/docs/assets/raiffa-artwork.png) |
 | [roth-artwork.webp](roth-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/roth/main/docs/assets/roth-package.png) |

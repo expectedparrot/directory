@@ -99,16 +99,6 @@ Bewley is a local-first qualitative-coding CLI for interview transcripts and oth
 
 [GitHub](https://github.com/expectedparrot/bewley) · [Tutorial](https://expectedparrot.github.io/bewley/)
 
-### Bower
-
-<p align="center">
-  <a href="https://github.com/expectedparrot/bower"><img src="docs/assets/bower-artwork.webp" width="640" alt="Bower artwork: a green parrot consultant in a suit and glasses holding an analysis tablet, inside expectation brackets"></a>
-</p>
-
-Bower is a CLI for hypothesis-driven stakeholder studies. It records firm context and sourced information about people, captures the commissioning brief, and designs customized interviews to test hypotheses. Human surveys and synthetic personas run through EDSL; Bower registers the returned results, preserves provenance, and links findings to evidence and follow-up work.
-
-[GitHub](https://github.com/expectedparrot/bower) · [Documentation](https://github.com/expectedparrot/bower#readme) · [HTML walkthrough](https://github.com/expectedparrot/bower/blob/main/docs/index.html)
-
 ### Burr
 
 <p align="center">
@@ -179,26 +169,6 @@ Helmer is an agent-first CLI for Delphi expert elicitation. It collects numerica
 
 [GitHub](https://github.com/expectedparrot/helmer) · [Tutorial](https://github.com/expectedparrot/helmer/blob/main/docs/tutorial.md)
 
-### Ishikawa
-
-<p align="center">
-  <a href="https://github.com/expectedparrot/ishikawa"><img src="docs/assets/ishikawa-artwork.webp" width="640" alt="Ishikawa artwork: a green parrot drawing a fishbone diagram inside expectation brackets"></a>
-</p>
-
-Ishikawa is an agent-friendly Python CLI for cause-and-effect analysis and fishbone diagrams. It organizes possible causes into categories and nested why chains, records supporting and contradicting evidence, and tracks investigations and corrective actions. JSON project files, SVG diagrams, and searchable HTML reports preserve hypotheses and assessments without treating them as proven root causes.
-
-[GitHub](https://github.com/expectedparrot/ishikawa) · [Documentation](https://github.com/expectedparrot/ishikawa#readme) · [Quickstart](https://github.com/expectedparrot/ishikawa#install-and-try)
-
-### Kahn
-
-<p align="center">
-  <a href="https://github.com/expectedparrot/kahn"><img src="docs/assets/kahn-artwork.webp" width="640" alt="Kahn package artwork"></a>
-</p>
-
-Kahn uses two-axis scenario planning to help a team explore four plausible futures, such as fast or slow housing growth crossed with high or low remote work. It turns environmental forces and critical uncertainties into a scenario matrix, develops narratives for the resulting futures, and evaluates strategic options across them.
-
-[GitHub](https://github.com/expectedparrot/kahn) · [Tutorial](https://expectedparrot.github.io/kahn/)
-
 ### Katz
 
 <p align="center">
@@ -220,16 +190,6 @@ Kean is an agent-first CLI for evidence-backed event graphs on an ordinary epiq 
 [GitHub (private)](https://github.com/expectedparrot/kean) · [Documentation (access required)](https://github.com/expectedparrot/kean#readme)
 
 Local checkout: `~/tools/ep/kean`.
-
-### Langley
-
-<p align="center">
-  <a href="https://github.com/expectedparrot/langley"><img src="docs/assets/langley-artwork.webp" width="640" alt="Langley package artwork"></a>
-</p>
-
-Langley implements Richards Heuer's Analysis of Competing Hypotheses method. A researcher can build an evidence matrix for rival explanations and see which observations contradict each one. It compares evidence across hypotheses, records a durable audit trail, runs sensitivity analysis, and generates portable EDSL jobs for AI-assisted analysis.
-
-[GitHub](https://github.com/expectedparrot/langley) · [Tutorial](https://expectedparrot.github.io/langley/)
 
 ### MCDA
 
@@ -276,16 +236,6 @@ Perla is a local-first CLI for competitive wargaming. It tests strategic decisio
 Predict helps researchers forecast binary events and track the evidence behind each estimate. Map a condition into yes and no branches, forecast the target on each branch, and combine the estimates into an overall probability. When outcomes resolve, compare the original forecast with the forecast for the branch that occurred.
 
 [GitHub](https://github.com/expectedparrot/predict) · [Documentation](https://expectedparrot.github.io/predict/) · [Conditional forecasting walkthrough](https://github.com/expectedparrot/predict/blob/main/docs/CONDITIONAL_FORECASTS.md)
-
-### Premortem
-
-<p align="center">
-  <a href="https://github.com/expectedparrot/premortem"><img src="docs/assets/premortem-artwork.webp" width="640" alt="Premortem package artwork"></a>
-</p>
-
-Premortem facilitates a structured, Gary Klein-style pre-mortem for a decision, project, launch, or strategy. It elicits failure modes from stakeholder personas, builds and scores a causal graph, develops mitigations and a research agenda, and renders a final report.
-
-[GitHub](https://github.com/expectedparrot/premortem) · [Tutorial](https://expectedparrot.github.io/premortem/)
 
 ### Pruefung
 
@@ -436,7 +386,6 @@ The projects below use each package as a research instrument, not just as a soft
 | Aivis | How stable are AI-generated brand recommendations across prompts, models, and time, and which prompt properties drive visibility? | Track a category of local or open-source products weekly; audit judge agreement against blinded human coders. |
 | Ariel | Which fair-division procedures produce allocations that participants regard as fair, strategy-proof, and easy to understand? | Compare two allocation rules in a simulated or human classroom allocation exercise; collect envy and satisfaction ratings. |
 | Bewley | Under what conditions do AI-assisted qualitative coding workflows improve coding speed without reducing interpretive validity? | Have human coders and an AI-assisted workflow code the same interview excerpts; compare agreement, omissions, and time. |
-| Bower | Do hypothesis-led stakeholder interviews surface decision-relevant evidence that generic interviews miss? | Compare tailored and generic interview guides on a small stakeholder case; assess evidence coverage with blinded reviewers. |
 | Burr | How sensitive are driver-based company forecasts to sourced assumptions and formula choices? | Recreate a historical company forecast, perturb assumptions, and compare forecast errors with a simple trend baseline. |
 | Dewey | Does a provenance-aware literature review workflow improve screening consistency and retrieval of relevant studies? | Give reviewers the same search corpus; compare inclusion decisions, citation traceability, and time with a standard spreadsheet workflow. |
 | Earnings | Can simulated analyst panels anticipate the topics and questions that occur on real earnings calls? | Backtest dated call transcripts using only pre-call information; compare topic recall and question coverage against simple baselines. |
@@ -444,17 +393,13 @@ The projects below use each package as a research instrument, not just as a soft
 | Green | How well do simulated choice experiments recover human preferences and willingness to pay under different task designs? | Use a public conjoint dataset, reproduce estimates, then test whether a synthetic panel recovers held-out choices. |
 | Golden | Do explicit constraints and evidence-backed product comparisons produce choices that better match consumers' stated priorities? | Compare a transparent utility workflow with a simple price-and-rating ranking on a small product category. |
 | Helmer | When does anonymous iterative feedback improve expert forecast accuracy, and when does it merely increase consensus? | Run a small Delphi exercise on resolvable questions; compare round-wise accuracy and dispersion to a no-feedback control or baseline. |
-| Ishikawa | Do structured cause maps help teams identify root causes more accurately than unstructured brainstorming? | Give teams a known incident case, randomize the analysis format, and score identified causes against a documented postmortem. |
-| Kahn | Do scenario-planning exercises improve the robustness of strategic choices under uncertainty? | Compare plans made with a scenario matrix against a single forecast, then score both against held-out historical shocks. |
 | Katz | Can version-linked review ledgers reduce duplicate findings and improve the reproducibility of manuscript peer review? | Have reviewers assess one paper independently using a shared ledger; compare overlap, resolution tracking, and missing evidence. |
 | Kean | Does representing competing causal claims with explicit evidence links improve analyst agreement and revision quality? | Build a small claim-evidence graph for a public controversy and compare structured versus prose-only assessments. |
-| Langley | Does Analysis of Competing Hypotheses reduce confirmation bias compared with narrative evidence review? | Reanalyze a historical case with the ACH matrix and a prose control; blind-score hypothesis discrimination and auditability. |
 | MCDA | How sensitive are multi-criteria rankings to weight elicitation method and aggregation rule? | Rank a set of campus or public-policy options using participant weights; compare weighted-sum and outranking results. |
 | Niles | Do structured relationship-management reminders improve follow-up completion or response rates in small research teams? | Pilot a consent-based follow-up log with a student organization; compare completion before and after reminders. |
 | Oneheart | How do network structure and behavioral rules affect cooperation and norm emergence in multi-agent simulations? | Run a repeated public-goods or coordination game across network structures; test robustness across seeds and models. |
 | Perla | How accurately can adversarial, role-separated wargames anticipate strategic moves in historical crises? | Replay a bounded historical decision using dated evidence and score registered predictions against the record. |
 | Predict | When does knowing whether a condition occurred improve forecast accuracy? | Record an unconditional forecast and both branch forecasts before the condition resolves. Compare Brier scores for the unconditional and realized-branch forecasts across the same events. |
-| Premortem | Does a structured premortem increase detection of project failure modes and adoption of mitigations? | Randomize student teams to premortem or standard planning; blind-rate risk coverage and mitigation specificity. |
 | Pruefung | Can AI-generated assessment items measure the intended learning outcomes as reliably as instructor-written items? | Build equivalent quiz forms, check alignment with a rubric, and compare difficulty and discrimination in a class pilot. |
 | Raiffa | When is collecting additional information worth its cost in real decisions, and how accurately do decision models identify that threshold? | Model a bounded decision with uncertain outcomes; compare value-of-information recommendations to observed choices or outcomes. |
 | Roth | How do matching mechanisms affect realized preferences, stability, and perceived fairness in two-sided allocation? | Compare deferred acceptance variants on a class project or public matching dataset; report ranks and unmatched rates. |
