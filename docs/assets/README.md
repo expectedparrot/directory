@@ -16,19 +16,15 @@ their upstream sources for future updates.
 
 | Local file | Source |
 | --- | --- |
-| [aivis-artwork.webp](aivis-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/aivis/main/assets/aivis-overview.png) |
 | [ariel-artwork.webp](ariel-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/ariel/main/assets/ariel.png) |
 | [bewley-artwork.webp](bewley-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/bewley/main/docs/assets/bewley-package.png) |
 | [dewey-artwork.webp](dewey-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/dewey/main/assets/dewey-literature-parrot.png) |
 | [earnings-artwork.webp](earnings-artwork.webp) | User-supplied artwork; [original PNG (private repository)](https://github.com/expectedparrot/earnings/blob/main/docs/assets/earnings-artwork.png) |
-| [flyvbjerg-artwork.webp](flyvbjerg-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/flyvbjerg/main/docs/flyvbjerg-art.png) |
-| [golden-artwork.webp](golden-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/golden/main/docs/assets/golden-artwork.png) |
 | [green-artwork.webp](green-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/green/main/docs/assets/green-conjoint-artwork.png) |
 | [helmer-artwork.webp](helmer-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/helmer/main/docs/assets/helmer-artwork.png) |
 | [katz-artwork.webp](katz-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/katz/main/docs/katz-economist-parrot.png) |
 | [labeling-artwork.webp](labeling-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/urteil/master/docs/assets/labeling-parrot.png) |
 | [mcda-artwork.webp](mcda-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/mcda/main/docs/mcda-package.png) |
-| [niles-artwork.webp](niles-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/niles/master/docs/assets/niles-artwork.png) |
 | [predict-artwork.webp](predict-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/predict/main/docs/assets/predict-artwork.png) |
 | [pruefung-artwork.webp](pruefung-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/pruefung/main/assets/pruefung-artwork.png) |
 | [raiffa-artwork.webp](raiffa-artwork.webp) | User-supplied artwork; [original PNG](https://raw.githubusercontent.com/expectedparrot/raiffa/main/docs/assets/raiffa-artwork.png) |
@@ -39,5 +35,4 @@ their upstream sources for future updates.
 | [uxtest-artwork.webp](uxtest-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/uxtest/main/docs/assets/uxtest-package.png) |
 | [voting-artwork.webp](voting-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/voting/main/docs/assets/voting-mark.png) |
 | [zugunruhe-artwork.webp](zugunruhe-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/zugunruhe/main/assets/readme-artwork.png) |
-| [zwicky-artwork.webp](zwicky-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/zwicky/main/docs/assets/zwicky-morphological-parrots.png) |
 | [zwill-artwork.webp](zwill-artwork.webp) | [Original](https://raw.githubusercontent.com/expectedparrot/zwill/main/docs/assets/zwill-package.png) |

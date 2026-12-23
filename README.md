@@ -69,16 +69,6 @@ Conversation is an EDSL-based package for simulating structured, multi-agent con
 
 Focused, agent-friendly CLIs and supporting libraries for research workflows, with links to their repositories and available tutorials or documentation.
 
-### Aivis
-
-<p align="center">
-  <a href="https://github.com/expectedparrot/aivis"><img src="docs/assets/aivis-artwork.webp" width="640" alt="Aivis AI brand-visibility measurement overview"></a>
-</p>
-
-Aivis is an agent-facing CLI for measuring how brands and competitors appear in AI-generated answers. It administers a reusable prompt library across models, extracts tracked-brand observations with an EDSL judge, and stores deterministic time-series records for share of voice, mention rate, recommendations, sentiment, and citation influence.
-
-[GitHub](https://github.com/expectedparrot/aivis) · [Tutorial](https://github.com/expectedparrot/aivis#install-and-quickstart)
-
 ### Ariel
 
 <p align="center">
@@ -129,16 +119,6 @@ Earnings is an agent-first CLI for predicting and preparing earnings calls. It f
 
 [GitHub (private)](https://github.com/expectedparrot/earnings) · [Documentation (access required)](https://github.com/expectedparrot/earnings#readme) · [Agent guide (access required)](https://github.com/expectedparrot/earnings/blob/main/earnings/agent_guide.md)
 
-### Flyvbjerg
-
-<p align="center">
-  <a href="https://github.com/expectedparrot/flyvbjerg"><img src="docs/assets/flyvbjerg-artwork.webp" width="640" alt="Flyvbjerg package artwork"></a>
-</p>
-
-Use Flyvbjerg for reference-class forecasting when historical outcomes from comparable projects can inform a new estimate, such as the likely duration of a renovation. It preserves comparable cases, sources, events, claims, metrics, missingness, dependence clusters, and frozen analyses in an auditable evidence ledger, turning accepted observations into defensible reference-class distributions.
-
-[GitHub](https://github.com/expectedparrot/flyvbjerg) · [Tutorial](https://expectedparrot.github.io/flyvbjerg/)
-
 ### Green
 
 <p align="center">
@@ -148,16 +128,6 @@ Use Flyvbjerg for reference-class forecasting when historical outcomes from comp
 Green is an agent-first toolkit for conjoint analysis and discrete-choice experiments. It helps design choice tasks, generate EDSL fieldwork, estimate preference models, and produce part-worths, willingness-to-pay estimates, market-share simulations, and sensitivity analyses.
 
 [GitHub](https://github.com/expectedparrot/green) · [Tutorial](https://github.com/expectedparrot/green/blob/main/docs/index.html)
-
-### Golden
-
-<p align="center">
-  <a href="https://github.com/expectedparrot/golden"><img src="docs/assets/golden-artwork.webp" width="640" alt="Golden artwork: an Expected Parrot evaluating product ratings"></a>
-</p>
-
-Golden is an agent-first CLI for evidence-backed consumer decisions. It combines structured preference interviews, explicit constraints, sourced product research, sensitivity analysis, and an interactive utility-versus-price explorer to help consumers make transparent, auditable choices.
-
-[GitHub](https://github.com/expectedparrot/golden) · [Tutorial](https://github.com/expectedparrot/golden/blob/main/docs/index.html)
 
 ### Helmer
 
@@ -200,16 +170,6 @@ Local checkout: `~/tools/ep/kean`.
 MCDA is an agent-first, JSON-enveloped CLI for multi-criteria decision analysis. It records participants, alternatives, criteria, weights, thresholds, and performance assessments, then compares options using transparent weighted-sum or ELECTRE III analysis while preserving auditable project state.
 
 [GitHub](https://github.com/expectedparrot/mcda) · [Tutorial](https://github.com/expectedparrot/mcda#full-example-choosing-an-office-lease)
-
-### Niles
-
-<p align="center">
-  <a href="https://github.com/expectedparrot/niles"><img src="docs/assets/niles-artwork.webp" width="640" alt="Niles package artwork"></a>
-</p>
-
-Niles is a local-first CRM CLI for relationship work. It manages contacts, interaction notes, follow-up tasks, teammates, materials, surveys, human intake, and reviewed model recommendations through a machine-readable interface.
-
-[GitHub](https://github.com/expectedparrot/niles) · [Tutorial](https://expectedparrot.github.io/niles/)
 
 ### Oneheart
 
@@ -353,16 +313,6 @@ Zugunruhe is an agent-focused migration CLI for moving Qualtrics and SurveyMonke
 
 [GitHub](https://github.com/expectedparrot/zugunruhe) · [Tutorial](https://expectedparrot.github.io/zugunruhe/)
 
-### Zwicky
-
-<p align="center">
-  <a href="https://github.com/expectedparrot/zwicky"><img src="docs/assets/zwicky-artwork.webp" width="640" alt="Zwicky package artwork"></a>
-</p>
-
-Use Zwicky for morphological analysis when a product or service has several design dimensions and you need to explain which combinations are compatible. It defines dimensions and values, generates configurations, applies constraints, and supports AI- and human-assisted evaluation, Pareto analysis, and concept selection.
-
-[GitHub](https://github.com/expectedparrot/zwicky) · [Tutorial](https://expectedparrot.github.io/zwicky/)
-
 ### Zwill
 
 <p align="center">
@@ -383,20 +333,16 @@ The projects below use each package as a research instrument, not just as a soft
 | Epiq | Does explicit claim provenance and revision history improve the accuracy and reproducibility of evidence-based answers? | Build a small sourced dataset on a changing topic; have independent reviewers answer questions with and without provenance records. |
 | AISS | Which interaction rules and information treatments cause simulated bargaining outcomes to change, and do those effects resemble human experiments? | Reproduce a classic bargaining game, vary one treatment, and compare model estimates with a published human result. |
 | Conversation | How do turn-taking rules, group composition, and model diversity affect consensus, information sharing, and minority influence? | Run controlled small-group discussions with one varied factor and code transcripts using a fixed rubric. |
-| Aivis | How stable are AI-generated brand recommendations across prompts, models, and time, and which prompt properties drive visibility? | Track a category of local or open-source products weekly; audit judge agreement against blinded human coders. |
 | Ariel | Which fair-division procedures produce allocations that participants regard as fair, strategy-proof, and easy to understand? | Compare two allocation rules in a simulated or human classroom allocation exercise; collect envy and satisfaction ratings. |
 | Bewley | Under what conditions do AI-assisted qualitative coding workflows improve coding speed without reducing interpretive validity? | Have human coders and an AI-assisted workflow code the same interview excerpts; compare agreement, omissions, and time. |
 | Burr | How sensitive are driver-based company forecasts to sourced assumptions and formula choices? | Recreate a historical company forecast, perturb assumptions, and compare forecast errors with a simple trend baseline. |
 | Dewey | Does a provenance-aware literature review workflow improve screening consistency and retrieval of relevant studies? | Give reviewers the same search corpus; compare inclusion decisions, citation traceability, and time with a standard spreadsheet workflow. |
 | Earnings | Can simulated analyst panels anticipate the topics and questions that occur on real earnings calls? | Backtest dated call transcripts using only pre-call information; compare topic recall and question coverage against simple baselines. |
-| Flyvbjerg | Does reference-class forecasting reduce planning errors relative to inside-view estimates across project types? | Assemble a small historical project dataset and compare forecasts with and without a matched reference class. |
 | Green | How well do simulated choice experiments recover human preferences and willingness to pay under different task designs? | Use a public conjoint dataset, reproduce estimates, then test whether a synthetic panel recovers held-out choices. |
-| Golden | Do explicit constraints and evidence-backed product comparisons produce choices that better match consumers' stated priorities? | Compare a transparent utility workflow with a simple price-and-rating ranking on a small product category. |
 | Helmer | When does anonymous iterative feedback improve expert forecast accuracy, and when does it merely increase consensus? | Run a small Delphi exercise on resolvable questions; compare round-wise accuracy and dispersion to a no-feedback control or baseline. |
 | Katz | Can version-linked review ledgers reduce duplicate findings and improve the reproducibility of manuscript peer review? | Have reviewers assess one paper independently using a shared ledger; compare overlap, resolution tracking, and missing evidence. |
 | Kean | Does representing competing causal claims with explicit evidence links improve analyst agreement and revision quality? | Build a small claim-evidence graph for a public controversy and compare structured versus prose-only assessments. |
 | MCDA | How sensitive are multi-criteria rankings to weight elicitation method and aggregation rule? | Rank a set of campus or public-policy options using participant weights; compare weighted-sum and outranking results. |
-| Niles | Do structured relationship-management reminders improve follow-up completion or response rates in small research teams? | Pilot a consent-based follow-up log with a student organization; compare completion before and after reminders. |
 | Oneheart | How do network structure and behavioral rules affect cooperation and norm emergence in multi-agent simulations? | Run a repeated public-goods or coordination game across network structures; test robustness across seeds and models. |
 | Perla | How accurately can adversarial, role-separated wargames anticipate strategic moves in historical crises? | Replay a bounded historical decision using dated evidence and score registered predictions against the record. |
 | Predict | When does knowing whether a condition occurred improve forecast accuracy? | Record an unconditional forecast and both branch forecasts before the condition resolves. Compare Brier scores for the unconditional and realized-branch forecasts across the same events. |
@@ -412,7 +358,6 @@ The projects below use each package as a research instrument, not just as a soft
 | Zermelo | How many pairwise comparisons are needed to recover reliable rankings, and when does adaptive sampling help? | Rank a small set of essays or products under fixed and adaptive comparison budgets; assess held-out ranking accuracy. |
 | Zitate | How accurately can human and model reviewers detect unsupported or misrepresented citations in manuscripts? | Create a benchmark of claims with verified source passages and test citation-audit judgments against expert labels. |
 | Zugunruhe | Which survey constructs and logic survive migration between survey platforms, and where do conversions change respondent experience? | Convert a public or consented instrument and compare item semantics, branching behavior, and rendered forms across platforms. |
-| Zwicky | Does morphological exploration help teams generate more diverse, feasible concepts than unconstrained brainstorming? | Compare concept sets from a structured design-space exercise and a brainstorming control; score novelty and feasibility blindly. |
 | Zwill | How much predictive validity do digital twins gain from persona detail, calibration data, and model choice? | Compare twin variants against held-out individual responses and aggregate distributions in a public survey dataset. |
 
 These are starting points rather than claims that the packages already establish validity. For human-subject work, use appropriate ethics review and consent; for public datasets, document licensing, sampling, and the limits of generalization. A publishable contribution can be a careful negative result or a clear validity boundary, not only a demonstration that a tool works.
